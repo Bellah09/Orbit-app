@@ -1,0 +1,10 @@
+{
+  "tabs": { "home": "Home", "watch": "Watch" },
+  "common": { "profile": "Profile", "cancel": "Cancel", "live": "LIVE", "back": "Back" },
+  "home": { "search": "Search teams, leagues, players", "noMatches": "No matches on this day" },
+  "watch": {
+    "highlights": "Highlights",
+    "liveUpcoming": "Live and upcoming",
+    "attribution": "Streams and highlights come from official publishers."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "tabs": { "home": "Início", "watch": "Assistir" },
+  "common": { "profile": "Perfil", "cancel": "Cancelar", "live": "AO VIVO", "back": "Voltar" },
+  "home": { "search": "Pesquisar times, ligas, jogadores", "noMatches": "Sem jogos neste dia" },
+  "watch": {
+    "highlights": "Destaques",
+    "liveUpcoming": "Ao vivo e próximos",
+    "attribution": "As transmissões e os destaques vêm de emissoras oficiais."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "tabs": { "home": "Accueil", "watch": "Regarder" },
+  "common": { "profile": "Profil", "cancel": "Annuler", "live": "EN DIRECT", "back": "Retour" },
+  "home": { "search": "Rechercher équipes, ligues, joueurs", "noMatches": "Aucun match ce jour" },
+  "watch": {
+    "highlights": "Temps forts",
+    "liveUpcoming": "En direct et à venir",
+    "attribution": "Les diffusions et résumés proviennent de diffuseurs officiels."
+  }
+}
