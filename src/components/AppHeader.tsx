@@ -1,9 +1,9 @@
 import { Pressable, StyleSheet, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@/src/theme/tokens';
-import { Icon } from '@/src/components/ui/Icon';
-import { Text } from '@/src/components/ui/Text';
+import { colors } from '@/theme/tokens';
+import { Icon } from '@/components/ui/Icon';
+import { Text } from '@/components/ui/Text';
 import { Logo } from './Logo';
 
 export function AppHeader() {

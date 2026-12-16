@@ -1,5 +1,5 @@
 import Svg, { Circle, Ellipse } from 'react-native-svg';
-import { colors } from '@/src/theme/tokens';
+import { colors } from '@/theme/tokens';
 
 // Placeholder logo: orbit ring and dot. Replace with the real logo file when available.
 export function Logo({ size = 36 }: { size?: number }) {

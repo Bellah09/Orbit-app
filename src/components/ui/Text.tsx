@@ -1,5 +1,5 @@
 import { StyleSheet, Text as RNText, TextProps } from 'react-native';
-import { colors, fonts } from '@/src/theme/tokens';
+import { colors, fonts } from '@/theme/tokens';
 
 type Variant = 'display' | 'title' | 'heading' | 'body' | 'strong' | 'caption' | 'label';
 type Props = TextProps & { variant?: Variant; muted?: boolean; color?: string };

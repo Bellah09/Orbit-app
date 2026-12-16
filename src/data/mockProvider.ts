@@ -1,4 +1,4 @@
-import { teamColors } from '@/src/theme/tokens';
+import { teamColors } from '@/theme/tokens';
 import { dayDiff } from './dates';
 import { FootballProvider } from './provider';
 import { Highlight, Match, Stream, Team } from './types';

@@ -1,5 +1,5 @@
 import { View } from 'react-native';
-import { fonts } from '@/src/theme/tokens';
+import { fonts } from '@/theme/tokens';
 import { Text } from './Text';
 
 // Placeholder club badge: a coloured circle with the first letter.

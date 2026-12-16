@@ -1,5 +1,5 @@
 import Svg, { Circle, Path, Rect } from 'react-native-svg';
-import { colors } from '@/src/theme/tokens';
+import { colors } from '@/theme/tokens';
 
 export type IconName = 'home' | 'watch' | 'search' | 'user' | 'back' | 'chevronLeft' | 'chevronRight' | 'play' | 'share';
 

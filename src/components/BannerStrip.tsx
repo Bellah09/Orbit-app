@@ -1,11 +1,11 @@
 import { FlatList, Pressable, StyleSheet, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors, fonts, radius } from '@/src/theme/tokens';
-import { Match } from '@/src/data/types';
-import { Badge } from '@/src/components/ui/Badge';
-import { Crest } from '@/src/components/ui/Crest';
-import { Text } from '@/src/components/ui/Text';
+import { colors, fonts, radius } from '@/theme/tokens';
+import { Match } from '@/data/types';
+import { Badge } from '@/components/ui/Badge';
+import { Crest } from '@/components/ui/Crest';
+import { Text } from '@/components/ui/Text';
 
 type Item = { kind: 'match'; match: Match } | { kind: 'sponsor' };
 

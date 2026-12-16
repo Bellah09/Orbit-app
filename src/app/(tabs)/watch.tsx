@@ -3,13 +3,13 @@ import { FlatList, Pressable, ScrollView, StyleSheet, View } from 'react-native'
 import { useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
-import { colors, fonts, radius } from '@/src/theme/tokens';
-import { useHighlights, useStreams } from '@/src/hooks/useFootball';
-import { AppHeader } from '@/src/components/AppHeader';
-import { Badge } from '@/src/components/ui/Badge';
-import { Icon } from '@/src/components/ui/Icon';
-import { Screen } from '@/src/components/ui/Screen';
-import { Text } from '@/src/components/ui/Text';
+import { colors, fonts, radius } from '@/theme/tokens';
+import { useHighlights, useStreams } from '@/hooks/useFootball';
+import { AppHeader } from '@/components/AppHeader';
+import { Badge } from '@/components/ui/Badge';
+import { Icon } from '@/components/ui/Icon';
+import { Screen } from '@/components/ui/Screen';
+import { Text } from '@/components/ui/Text';
 
 const FILTERS = ['All', 'Live', 'Highlights', 'Replays'];
 

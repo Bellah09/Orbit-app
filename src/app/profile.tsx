@@ -1,6 +1,6 @@
 import { useRouter } from 'expo-router';
-import { SimplePage } from '@/src/components/SimplePage';
-import { Button } from '@/src/components/ui/Button';
+import { SimplePage } from '@/components/SimplePage';
+import { Button } from '@/components/ui/Button';
 
 export default function ProfileScreen() {
   const router = useRouter();

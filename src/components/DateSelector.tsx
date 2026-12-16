@@ -1,8 +1,8 @@
 import { Pressable, StyleSheet, View } from 'react-native';
-import { colors, fonts } from '@/src/theme/tokens';
-import { addDays, DAY_NAMES, MONTH_NAMES } from '@/src/data/dates';
-import { Icon } from '@/src/components/ui/Icon';
-import { Text } from '@/src/components/ui/Text';
+import { colors, fonts } from '@/theme/tokens';
+import { addDays, DAY_NAMES, MONTH_NAMES } from '@/data/dates';
+import { Icon } from '@/components/ui/Icon';
+import { Text } from '@/components/ui/Text';
 
 function label(offset: number): string {
   if (offset === 0) return 'TODAY';

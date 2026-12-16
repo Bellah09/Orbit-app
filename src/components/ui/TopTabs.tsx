@@ -1,5 +1,5 @@
 import { Pressable, ScrollView, StyleSheet } from 'react-native';
-import { colors, fonts } from '@/src/theme/tokens';
+import { colors, fonts } from '@/theme/tokens';
 import { Text } from './Text';
 
 type Props = { tabs: string[]; value: string; onChange: (v: string) => void };

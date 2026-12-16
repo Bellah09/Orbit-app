@@ -1,5 +1,5 @@
 import { Pressable, StyleSheet, View } from 'react-native';
-import { colors, fonts, radius } from '@/src/theme/tokens';
+import { colors, fonts, radius } from '@/theme/tokens';
 import { Text } from './Text';
 
 type Props = { options: string[]; value: string; onChange: (v: string) => void };

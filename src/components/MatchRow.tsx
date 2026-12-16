@@ -1,9 +1,9 @@
 import { Pressable, StyleSheet, View } from 'react-native';
 import { useRouter } from 'expo-router';
-import { colors, fonts, radius } from '@/src/theme/tokens';
-import { Match } from '@/src/data/types';
-import { Crest } from '@/src/components/ui/Crest';
-import { Text } from '@/src/components/ui/Text';
+import { colors, fonts, radius } from '@/theme/tokens';
+import { Match } from '@/data/types';
+import { Crest } from '@/components/ui/Crest';
+import { Text } from '@/components/ui/Text';
 
 function statusText(m: Match): string {
   if (m.status === 'live') return `${m.minute ?? ''}’`;

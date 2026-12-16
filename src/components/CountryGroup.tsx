@@ -1,8 +1,8 @@
 import { Pressable, StyleSheet, View } from 'react-native';
 import { useRouter } from 'expo-router';
-import { colors, space } from '@/src/theme/tokens';
-import { Match } from '@/src/data/types';
-import { Text } from '@/src/components/ui/Text';
+import { colors, space } from '@/theme/tokens';
+import { Match } from '@/data/types';
+import { Text } from '@/components/ui/Text';
 import { MatchRow } from './MatchRow';
 
 export function CountryGroup({ country, leagueId, leagueName, matches }: { country: string; leagueId: string; leagueName: string; matches: Match[] }) {

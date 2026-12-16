@@ -1,10 +1,10 @@
 import { View } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
-import { colors } from '@/src/theme/tokens';
-import { useMatch } from '@/src/hooks/useFootball';
-import { Crest } from '@/src/components/ui/Crest';
-import { Text } from '@/src/components/ui/Text';
-import { DetailShell, PlaceholderPanel } from '@/src/components/DetailShell';
+import { colors } from '@/theme/tokens';
+import { useMatch } from '@/hooks/useFootball';
+import { Crest } from '@/components/ui/Crest';
+import { Text } from '@/components/ui/Text';
+import { DetailShell, PlaceholderPanel } from '@/components/DetailShell';
 
 export default function MatchScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();

@@ -6,8 +6,8 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { useFonts } from 'expo-font';
 import { Inter_400Regular, Inter_500Medium, Inter_600SemiBold, Inter_700Bold } from '@expo-google-fonts/inter';
 import { BarlowCondensed_600SemiBold, BarlowCondensed_700Bold } from '@expo-google-fonts/barlow-condensed';
-import '@/src/i18n';
-import { colors } from '@/src/theme/tokens';
+import '@/i18n';
+import { colors } from '@/theme/tokens';
 
 SplashScreen.preventAutoHideAsync();
 

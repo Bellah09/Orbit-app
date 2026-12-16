@@ -1,29 +1,32 @@
 import { Pressable, StyleSheet, View } from 'react-native';
 import { BlurView } from 'expo-blur';
-import { BottomTabBarProps } from '@react-navigation/bottom-tabs';
+import { useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { colors, fonts } from '@/src/theme/tokens';
-import { Icon } from '@/src/components/ui/Icon';
-import { Text } from '@/src/components/ui/Text';
+import { colors, fonts } from '@/theme/tokens';
+import { Icon } from '@/components/ui/Icon';
+import { Text } from '@/components/ui/Text';
 
-export function FloatingTabBar({ state, descriptors, navigation }: BottomTabBarProps) {
+type TabBarProps = {
+  state: { index: number; routes: { key: string; name: string }[] };
+  descriptors: Record<string, { options: { title?: string } }>;
+};
+
+export function FloatingTabBar({ state, descriptors }: TabBarProps) {
   const insets = useSafeAreaInsets();
+  const router = useRouter();
   return (
     <View pointerEvents="box-none" style={[styles.wrap, { bottom: Math.max(insets.bottom, 12) }]}>
       <BlurView intensity={40} tint="dark" style={styles.bar}>
         {state.routes.map((route, index) => {
           const focused = state.index === index;
-          const label = descriptors[route.key].options.title ?? route.name;
+          const label = descriptors[route.key]?.options.title ?? route.name;
           const color = focused ? colors.primary : colors.muted;
           return (
             <Pressable
               key={route.key}
               accessibilityRole="tab"
               accessibilityState={{ selected: focused }}
-              onPress={() => {
-                const event = navigation.emit({ type: 'tabPress', target: route.key, canPreventDefault: true });
-                if (!focused && !event.defaultPrevented) navigation.navigate(route.name, route.params);
-              }}
+              onPress={() => router.navigate(route.name === 'watch' ? '/watch' : '/')}
               style={[styles.tab, focused && { backgroundColor: colors.primarySoft }]}
             >
               <Icon name={route.name === 'watch' ? 'watch' : 'home'} color={color} />

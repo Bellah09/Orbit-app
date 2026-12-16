@@ -2,12 +2,12 @@ import { ReactNode, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { colors, radius } from '@/src/theme/tokens';
-import { Card } from '@/src/components/ui/Card';
-import { Icon } from '@/src/components/ui/Icon';
-import { Screen } from '@/src/components/ui/Screen';
-import { Text } from '@/src/components/ui/Text';
-import { TopTabs } from '@/src/components/ui/TopTabs';
+import { colors, radius } from '@/theme/tokens';
+import { Card } from '@/components/ui/Card';
+import { Icon } from '@/components/ui/Icon';
+import { Screen } from '@/components/ui/Screen';
+import { Text } from '@/components/ui/Text';
+import { TopTabs } from '@/components/ui/TopTabs';
 
 type Props = {
   title: string;

@@ -1,4 +1,4 @@
-import { DetailShell, PlaceholderPanel } from '@/src/components/DetailShell';
+import { DetailShell, PlaceholderPanel } from '@/components/DetailShell';
 
 export default function TeamScreen() {
   return (

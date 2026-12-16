@@ -1,6 +1,6 @@
 import { Tabs } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { FloatingTabBar } from '@/src/components/FloatingTabBar';
+import { FloatingTabBar } from '@/components/FloatingTabBar';
 
 export default function TabsLayout() {
   const { t } = useTranslation();

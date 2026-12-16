@@ -1,5 +1,5 @@
 import { StyleSheet, View, ViewStyle } from 'react-native';
-import { colors, fonts } from '@/src/theme/tokens';
+import { colors, fonts } from '@/theme/tokens';
 import { Text } from './Text';
 
 type Variant = 'live' | 'neutral' | 'outline' | 'sponsored';

@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query';
-import { provider } from '@/src/data';
+import { provider } from '@/data';
 
 export const useMatches = (dateKey: string) =>
   useQuery({ queryKey: ['matches', dateKey], queryFn: () => provider.getMatches(dateKey) });

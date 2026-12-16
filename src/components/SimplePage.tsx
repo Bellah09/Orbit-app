@@ -1,10 +1,10 @@
 import { ReactNode } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { useRouter } from 'expo-router';
-import { colors, radius } from '@/src/theme/tokens';
-import { Icon } from '@/src/components/ui/Icon';
-import { Screen } from '@/src/components/ui/Screen';
-import { Text } from '@/src/components/ui/Text';
+import { colors, radius } from '@/theme/tokens';
+import { Icon } from '@/components/ui/Icon';
+import { Screen } from '@/components/ui/Screen';
+import { Text } from '@/components/ui/Text';
 
 export function SimplePage({ title, note, children }: { title: string; note?: string; children?: ReactNode }) {
   const router = useRouter();

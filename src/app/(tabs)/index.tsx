@@ -2,16 +2,16 @@ import { useMemo, useState } from 'react';
 import { ActivityIndicator, ScrollView, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@/src/theme/tokens';
-import { addDays, toDateKey } from '@/src/data/dates';
-import { Match } from '@/src/data/types';
-import { useMatches } from '@/src/hooks/useFootball';
-import { AppHeader } from '@/src/components/AppHeader';
-import { BannerStrip } from '@/src/components/BannerStrip';
-import { CountryGroup } from '@/src/components/CountryGroup';
-import { DateSelector } from '@/src/components/DateSelector';
-import { Screen } from '@/src/components/ui/Screen';
-import { Text } from '@/src/components/ui/Text';
+import { colors } from '@/theme/tokens';
+import { addDays, toDateKey } from '@/data/dates';
+import { Match } from '@/data/types';
+import { useMatches } from '@/hooks/useFootball';
+import { AppHeader } from '@/components/AppHeader';
+import { BannerStrip } from '@/components/BannerStrip';
+import { CountryGroup } from '@/components/CountryGroup';
+import { DateSelector } from '@/components/DateSelector';
+import { Screen } from '@/components/ui/Screen';
+import { Text } from '@/components/ui/Text';
 
 type Group = { key: string; country: string; leagueId: string; leagueName: string; matches: Match[] };
 
