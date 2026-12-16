@@ -1,10 +1,39 @@
 {
-  "tabs": { "home": "Home", "watch": "Watch" },
-  "common": { "profile": "Profile", "cancel": "Cancel", "live": "LIVE", "back": "Back" },
-  "home": { "search": "Search teams, leagues, players", "noMatches": "No matches on this day" },
+  "tabs": {
+    "home": "Home",
+    "watch": "Watch"
+  },
+  "common": {
+    "profile": "Profile",
+    "cancel": "Cancel",
+    "live": "LIVE",
+    "back": "Back"
+  },
+  "home": {
+    "search": "Search teams, leagues, players",
+    "noMatches": "No matches on this day"
+  },
   "watch": {
     "highlights": "Highlights",
     "liveUpcoming": "Live and upcoming",
     "attribution": "Streams and highlights come from official publishers."
+  },
+  "match": {
+    "watchLive": "Watch live",
+    "watchLiveHint": "Tap play to stream on the official broadcaster.",
+    "timeline": "Timeline",
+    "info": "Match info",
+    "noEvents": "No events yet",
+    "noStats": "Stats appear when the match starts",
+    "source": "Official stream from the publisher · embedded via Scorebat",
+    "stats": "Match stats",
+    "competition": "Competition",
+    "matchday": "Matchday",
+    "kickoff": "Kick-off",
+    "stadium": "Stadium",
+    "city": "City",
+    "country": "Country",
+    "referee": "Referee",
+    "attendance": "Attendance"
   }
 }

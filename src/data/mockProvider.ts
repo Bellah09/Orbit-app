@@ -1,7 +1,7 @@
 import { teamColors } from '@/theme/tokens';
 import { dayDiff } from './dates';
 import { FootballProvider } from './provider';
-import { Highlight, Match, Stream, Team } from './types';
+import { Highlight, Match, MatchEvent, MatchInfo, Stream, StatRow, Team } from './types';
 
 const T = (id: string, name: string, color: string): Team => ({ id, name, color });
 const atlas = T('atlas', 'Atlas FC', teamColors.blue);
@@ -52,6 +52,54 @@ const streams: Stream[] = [
 const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 const strip = ({ day, ...m }: Fixture): Match => m;
 
+const ev = (
+  minute: number,
+  side: 'home' | 'away',
+  kind: 'goal' | 'yellow' | 'red' | 'sub' | 'foul',
+  main: string,
+  secondary?: string,
+  score?: string,
+): MatchEvent => ({ type: 'event', minute, side, kind, main, secondary, score });
+
+// Sample timeline for match m1 (latest first). Home events: minute at the start. Away events: minute at the end.
+const m1Events: MatchEvent[] = [
+  ev(63, 'home', 'foul', 'L. Obi', 'Foul'),
+  ev(61, 'away', 'yellow', 'R. Kane', 'Foul'),
+  ev(58, 'home', 'goal', 'D. Vance', 'K. Adu', '2 - 1'),
+  ev(52, 'away', 'foul', 'R. Kane', 'Foul'),
+  { type: 'ht', label: 'HT 1 - 1' },
+  { type: 'added', label: 'Additional time 1 min' },
+  ev(41, 'away', 'sub', 'M. Cruz', 'P. Dane'),
+  ev(34, 'away', 'goal', 'A. Silva', 'S. Mora', '1 - 1'),
+  ev(27, 'away', 'yellow', 'T. Reyes', 'Foul'),
+  ev(20, 'home', 'foul', 'L. Obi', 'Foul'),
+  ev(12, 'home', 'goal', 'D. Vance', 'K. Adu', '1 - 0'),
+  ev(8, 'away', 'foul', 'T. Reyes', 'Foul'),
+];
+
+const m1Info: MatchInfo = {
+  competition: 'Premier Division',
+  matchday: '14',
+  kickoff: 'Today · 19:00',
+  stadium: 'Atlas Park',
+  city: 'Northport',
+  country: 'England',
+  referee: 'M. Hale',
+  attendance: '38,420',
+};
+
+const m1Stats: StatRow[] = [
+  { label: 'Possession', home: '54%', away: '46%', homeShare: 54 },
+  { label: 'Shots', home: '14', away: '9', homeShare: 61 },
+  { label: 'Shots on target', home: '6', away: '3', homeShare: 67 },
+  { label: 'Corners', home: '7', away: '4', homeShare: 64 },
+  { label: 'Fouls', home: '11', away: '13', homeShare: 46 },
+  { label: 'Yellow cards', home: '1', away: '2', homeShare: 33 },
+  { label: 'Red cards', home: '0', away: '0', homeShare: 50 },
+  { label: 'Offsides', home: '2', away: '3', homeShare: 40 },
+  { label: 'Pass accuracy', home: '86%', away: '81%', homeShare: 51 },
+];
+
 export const mockProvider: FootballProvider = {
   async getMatches(dateKey) {
     await wait(250);
@@ -70,5 +118,29 @@ export const mockProvider: FootballProvider = {
   async getStreams() {
     await wait(200);
     return streams;
+  },
+  async getMatchEvents(id) {
+    await wait(150);
+    return id === 'm1' ? m1Events : [];
+  },
+  async getMatchInfo(id) {
+    await wait(150);
+    if (id === 'm1') return m1Info;
+    const found = fixtures.find((x) => x.id === id);
+    if (!found) return null;
+    return {
+      competition: found.leagueName,
+      matchday: '—',
+      kickoff: found.kickoff,
+      stadium: '—',
+      city: '—',
+      country: found.country,
+      referee: '—',
+      attendance: '—',
+    };
+  },
+  async getMatchStats(id) {
+    await wait(150);
+    return id === 'm1' ? m1Stats : [];
   },
 };

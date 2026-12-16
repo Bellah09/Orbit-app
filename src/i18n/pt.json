@@ -1,10 +1,39 @@
 {
-  "tabs": { "home": "Início", "watch": "Assistir" },
-  "common": { "profile": "Perfil", "cancel": "Cancelar", "live": "AO VIVO", "back": "Voltar" },
-  "home": { "search": "Pesquisar times, ligas, jogadores", "noMatches": "Sem jogos neste dia" },
+  "tabs": {
+    "home": "Início",
+    "watch": "Assistir"
+  },
+  "common": {
+    "profile": "Perfil",
+    "cancel": "Cancelar",
+    "live": "AO VIVO",
+    "back": "Voltar"
+  },
+  "home": {
+    "search": "Pesquisar times, ligas, jogadores",
+    "noMatches": "Sem jogos neste dia"
+  },
   "watch": {
     "highlights": "Destaques",
     "liveUpcoming": "Ao vivo e próximos",
     "attribution": "As transmissões e os destaques vêm de emissoras oficiais."
+  },
+  "match": {
+    "watchLive": "Assistir ao vivo",
+    "watchLiveHint": "Toque em reproduzir para ver na emissora oficial.",
+    "timeline": "Cronologia",
+    "info": "Informações do jogo",
+    "noEvents": "Ainda sem eventos",
+    "noStats": "As estatísticas aparecem quando o jogo começa",
+    "source": "Transmissão oficial do editor · incorporada via Scorebat",
+    "stats": "Estatísticas",
+    "competition": "Competição",
+    "matchday": "Jornada",
+    "kickoff": "Início",
+    "stadium": "Estádio",
+    "city": "Cidade",
+    "country": "País",
+    "referee": "Árbitro",
+    "attendance": "Público"
   }
 }

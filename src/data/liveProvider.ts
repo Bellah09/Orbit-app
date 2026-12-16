@@ -7,6 +7,9 @@ const notReady = () => Promise.reject(new Error('Live data provider is not imple
 export const liveProvider: FootballProvider = {
   getMatches: notReady,
   getMatch: notReady,
+  getMatchEvents: notReady,
+  getMatchInfo: notReady,
+  getMatchStats: notReady,
   getHighlights: notReady,
   getStreams: notReady,
 };

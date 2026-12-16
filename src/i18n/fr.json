@@ -1,10 +1,39 @@
 {
-  "tabs": { "home": "Accueil", "watch": "Regarder" },
-  "common": { "profile": "Profil", "cancel": "Annuler", "live": "EN DIRECT", "back": "Retour" },
-  "home": { "search": "Rechercher équipes, ligues, joueurs", "noMatches": "Aucun match ce jour" },
+  "tabs": {
+    "home": "Accueil",
+    "watch": "Regarder"
+  },
+  "common": {
+    "profile": "Profil",
+    "cancel": "Annuler",
+    "live": "EN DIRECT",
+    "back": "Retour"
+  },
+  "home": {
+    "search": "Rechercher équipes, ligues, joueurs",
+    "noMatches": "Aucun match ce jour"
+  },
   "watch": {
     "highlights": "Temps forts",
     "liveUpcoming": "En direct et à venir",
     "attribution": "Les diffusions et résumés proviennent de diffuseurs officiels."
+  },
+  "match": {
+    "watchLive": "Regarder en direct",
+    "watchLiveHint": "Touchez lecture pour suivre le match chez le diffuseur officiel.",
+    "timeline": "Chronologie",
+    "info": "Infos du match",
+    "noEvents": "Aucun événement pour le moment",
+    "noStats": "Les statistiques apparaissent au coup d’envoi",
+    "source": "Diffusion officielle de l’éditeur · intégrée via Scorebat",
+    "stats": "Statistiques",
+    "competition": "Compétition",
+    "matchday": "Journée",
+    "kickoff": "Coup d’envoi",
+    "stadium": "Stade",
+    "city": "Ville",
+    "country": "Pays",
+    "referee": "Arbitre",
+    "attendance": "Affluence"
   }
 }

@@ -19,3 +19,29 @@ export type Match = {
 
 export type Highlight = { id: string; title: string; subtitle: string };
 export type Stream = { id: string; matchId: string; title: string; meta: string; live: boolean };
+
+export type MatchEvent =
+  | {
+      type: 'event';
+      minute: number;
+      side: 'home' | 'away';
+      kind: 'goal' | 'yellow' | 'red' | 'sub' | 'foul';
+      main: string;
+      secondary?: string;
+      score?: string; // running score on goal rows, e.g. '2 - 1'
+    }
+  | { type: 'ht'; label: string }
+  | { type: 'added'; label: string };
+
+export type MatchInfo = {
+  competition: string;
+  matchday: string;
+  kickoff: string;
+  stadium: string;
+  city: string;
+  country: string;
+  referee: string;
+  attendance: string;
+};
+
+export type StatRow = { label: string; home: string; away: string; homeShare: number };
